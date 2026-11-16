@@ -1,3 +1,5 @@
+Nov 16, 2026 · @BraceroInSabot
+
 # Module: identity
 
 **Stories:** US-01 (staff accounts, sessions, permissions), US-24 (staff language).

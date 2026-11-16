@@ -9,6 +9,8 @@ repository; this wiki documents how each module implements them.
 | Module | Stories | Status |
 |---|---|---|
 | [[Identity]] | US-01, US-24 | Skeleton: `StaffUser` custom user model |
+| [[Version Expectations (V1, V2, V3)]] | US-01, US-24 | Completed |
+
 
 ## Repository references
 
